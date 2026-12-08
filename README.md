@@ -1,7 +1,7 @@
 # MediSlot Clinic Appointment Booking System (ITUE301 - Set B)
 
 - **Student Roll No:** 24DCE077
-- **Course:** ITUE301 — Advanced Web Development Frameworks (CSPIT / DEPSTAR, CHARUSAT)
+- **Course:** ITUE301 — Advanced Web Development Frameworks (DEPSTAR, CHARUSAT)
 
 ## 1. Project Folder Structure
 ```text
